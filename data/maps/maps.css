@@ -1,0 +1,3 @@
+#lan-duel #cancel-arena-load { margin: 0; }
+#lan-duel [data-map-label] { grid-column: 1 / -1; }
+#lan-duel [data-layout] { float: right; color: #dbedbb; }

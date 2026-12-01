@@ -1,8 +1,8 @@
-﻿# Golden Hour
+# Golden Hour
 
-A browser-based tactical shooter, currently in **beta**.
+A browser-based tactical shooter.
 
-Current version: **1.7**. Download the Windows build from the [Releases](../../releases) page.
+Current version: **2.0**. Download the Windows build from the [Releases](../../releases) page.
 
-- **Solo:** open `index.html` in a modern browser.
-- **LAN (1.5+):** run `Start-LAN.bat` from the release folder (it uses the bundled `Solstice-LAN.exe`, no Python needed). Guests open the join address shown in a browser.
+- **Solo:** open `Solo.html` in a modern browser.
+- **Multiplayer:** run `Multiplayer.exe` from the release folder (no Python needed). Guests open the join address shown in a browser.
